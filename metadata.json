@@ -1,0 +1,53 @@
+{
+  "projectType": "custom",
+  "schema": {
+    "primaryField": "destination",
+    "fields": [
+      {
+        "key": "date",
+        "label": "Date",
+        "type": "date",
+        "required": true,
+        "sortable": true
+      },
+      {
+        "key": "origin",
+        "label": "Origin",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "destination",
+        "label": "Destination",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "miles",
+        "label": "Miles",
+        "type": "number",
+        "required": true,
+        "listDisplay": true
+      },
+      {
+        "key": "purpose",
+        "label": "Purpose",
+        "type": "enum",
+        "options": ["Client Visit", "Meeting", "Errand", "Airport", "Job Site", "Other"],
+        "required": true,
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "reimbursed",
+        "label": "Reimbursed",
+        "type": "checked"
+      },
+      {
+        "key": "notes",
+        "label": "Notes",
+        "type": "text"
+      }
+    ]
+  }
+}
